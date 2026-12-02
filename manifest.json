@@ -1,0 +1,16 @@
+{
+  "name": "Descansos OPENOMI",
+  "short_name": "Descansos",
+  "description": "Cronómetro de descansos y baño con alarmas, funciona sin internet",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e8ecee",
+  "theme_color": "#f56b00",
+  "lang": "es-MX",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

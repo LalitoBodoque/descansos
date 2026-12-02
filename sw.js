@@ -1,6 +1,6 @@
 // Service worker: guarda la app en el cel para que abra sin internet.
 // Si cambias algún archivo, sube el número de VERSION para que el cel baje la nueva.
-const VERSION = 'descansos-v1';
+const VERSION = 'descansos-v2';
 const ARCHIVOS = [
   './',
   './index.html',
